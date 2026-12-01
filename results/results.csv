@@ -1,0 +1,181 @@
+model,label,group,pair,metric,value,ci_lo,ci_hi
+bm25,BM25 (keyword search),lexical,en->en,hit1,0.8056,0.7800,0.8311
+bm25,BM25 (keyword search),lexical,en->en,hit5,0.8911,0.8700,0.9111
+bm25,BM25 (keyword search),lexical,en->en,mrr10,0.8409,0.8185,0.8622
+bm25,BM25 (keyword search),lexical,fr->fr,hit1,0.7756,0.7478,0.8022
+bm25,BM25 (keyword search),lexical,fr->fr,hit5,0.8756,0.8533,0.8967
+bm25,BM25 (keyword search),lexical,fr->fr,mrr10,0.8189,0.7957,0.8413
+bm25,BM25 (keyword search),lexical,en->fr,hit1,0.1556,0.1311,0.1789
+bm25,BM25 (keyword search),lexical,en->fr,hit5,0.3133,0.2833,0.3444
+bm25,BM25 (keyword search),lexical,en->fr,mrr10,0.2280,0.2045,0.2521
+bm25,BM25 (keyword search),lexical,fr->en,hit1,0.2344,0.2078,0.2622
+bm25,BM25 (keyword search),lexical,fr->en,hit5,0.3900,0.3622,0.4222
+bm25,BM25 (keyword search),lexical,fr->en,mrr10,0.3019,0.2766,0.3282
+bm25,BM25 (keyword search),lexical,tax_fr_vs_en,hit1,-0.0300,-0.0578,-0.0044
+bm25,BM25 (keyword search),lexical,tax_cross_en_q_fr_docs,hit1,-0.6500,-0.6800,-0.6189
+bm25,BM25 (keyword search),lexical,tax_fr_vs_en,hit5,-0.0156,-0.0344,0.0033
+bm25,BM25 (keyword search),lexical,tax_cross_en_q_fr_docs,hit5,-0.5778,-0.6089,-0.5433
+bm25,BM25 (keyword search),lexical,tax_fr_vs_en,mrr10,-0.0220,-0.0417,-0.0020
+bm25,BM25 (keyword search),lexical,tax_cross_en_q_fr_docs,mrr10,-0.6129,-0.6398,-0.5860
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,en->en,hit1,0.8578,0.8333,0.8800
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,en->en,hit5,0.9489,0.9344,0.9633
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,en->en,mrr10,0.8964,0.8784,0.9128
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,fr->fr,hit1,0.5633,0.5311,0.5956
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,fr->fr,hit5,0.7222,0.6933,0.7511
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,fr->fr,mrr10,0.6296,0.6016,0.6587
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,en->fr,hit1,0.5422,0.5089,0.5756
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,en->fr,hit5,0.7278,0.6989,0.7578
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,en->fr,mrr10,0.6179,0.5893,0.6476
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,fr->en,hit1,0.3789,0.3478,0.4100
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,fr->en,hit5,0.5322,0.4989,0.5644
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,fr->en,mrr10,0.4429,0.4132,0.4729
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,tax_fr_vs_en,hit1,-0.2944,-0.3267,-0.2600
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,tax_cross_en_q_fr_docs,hit1,-0.3156,-0.3478,-0.2833
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,tax_fr_vs_en,hit5,-0.2267,-0.2556,-0.1978
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,tax_cross_en_q_fr_docs,hit5,-0.2211,-0.2489,-0.1933
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,tax_fr_vs_en,mrr10,-0.2668,-0.2942,-0.2393
+minilm-en,all-MiniLM-L6-v2 (English-only),english-only,tax_cross_en_q_fr_docs,mrr10,-0.2785,-0.3048,-0.2510
+me5-small,multilingual-e5-small,multilingual,en->en,hit1,0.9078,0.8878,0.9256
+me5-small,multilingual-e5-small,multilingual,en->en,hit5,0.9722,0.9611,0.9833
+me5-small,multilingual-e5-small,multilingual,en->en,mrr10,0.9366,0.9225,0.9496
+me5-small,multilingual-e5-small,multilingual,fr->fr,hit1,0.8678,0.8444,0.8900
+me5-small,multilingual-e5-small,multilingual,fr->fr,hit5,0.9467,0.9311,0.9611
+me5-small,multilingual-e5-small,multilingual,fr->fr,mrr10,0.9022,0.8840,0.9194
+me5-small,multilingual-e5-small,multilingual,en->fr,hit1,0.8311,0.8067,0.8556
+me5-small,multilingual-e5-small,multilingual,en->fr,hit5,0.9411,0.9244,0.9567
+me5-small,multilingual-e5-small,multilingual,en->fr,mrr10,0.8774,0.8577,0.8958
+me5-small,multilingual-e5-small,multilingual,fr->en,hit1,0.8022,0.7755,0.8278
+me5-small,multilingual-e5-small,multilingual,fr->en,hit5,0.9100,0.8911,0.9278
+me5-small,multilingual-e5-small,multilingual,fr->en,mrr10,0.8484,0.8276,0.8692
+me5-small,multilingual-e5-small,multilingual,tax_fr_vs_en,hit1,-0.0400,-0.0600,-0.0200
+me5-small,multilingual-e5-small,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0767,-0.0989,-0.0567
+me5-small,multilingual-e5-small,multilingual,tax_fr_vs_en,hit5,-0.0256,-0.0389,-0.0144
+me5-small,multilingual-e5-small,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0311,-0.0444,-0.0178
+me5-small,multilingual-e5-small,multilingual,tax_fr_vs_en,mrr10,-0.0344,-0.0479,-0.0208
+me5-small,multilingual-e5-small,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0592,-0.0746,-0.0454
+camembert-fr,sentence-camembert-base (French-only),french-only,en->en,hit1,0.4367,0.4044,0.4678
+camembert-fr,sentence-camembert-base (French-only),french-only,en->en,hit5,0.6311,0.5989,0.6622
+camembert-fr,sentence-camembert-base (French-only),french-only,en->en,mrr10,0.5212,0.4923,0.5479
+camembert-fr,sentence-camembert-base (French-only),french-only,fr->fr,hit1,0.6122,0.5811,0.6433
+camembert-fr,sentence-camembert-base (French-only),french-only,fr->fr,hit5,0.7878,0.7611,0.8167
+camembert-fr,sentence-camembert-base (French-only),french-only,fr->fr,mrr10,0.6859,0.6596,0.7135
+camembert-fr,sentence-camembert-base (French-only),french-only,en->fr,hit1,0.3211,0.2900,0.3511
+camembert-fr,sentence-camembert-base (French-only),french-only,en->fr,hit5,0.4989,0.4678,0.5322
+camembert-fr,sentence-camembert-base (French-only),french-only,en->fr,mrr10,0.3982,0.3706,0.4266
+camembert-fr,sentence-camembert-base (French-only),french-only,fr->en,hit1,0.4000,0.3689,0.4311
+camembert-fr,sentence-camembert-base (French-only),french-only,fr->en,hit5,0.5856,0.5533,0.6189
+camembert-fr,sentence-camembert-base (French-only),french-only,fr->en,mrr10,0.4827,0.4544,0.5119
+camembert-fr,sentence-camembert-base (French-only),french-only,tax_fr_vs_en,hit1,0.1756,0.1433,0.2100
+camembert-fr,sentence-camembert-base (French-only),french-only,tax_cross_en_q_fr_docs,hit1,-0.1156,-0.1467,-0.0833
+camembert-fr,sentence-camembert-base (French-only),french-only,tax_fr_vs_en,hit5,0.1567,0.1256,0.1878
+camembert-fr,sentence-camembert-base (French-only),french-only,tax_cross_en_q_fr_docs,hit5,-0.1322,-0.1633,-0.1000
+camembert-fr,sentence-camembert-base (French-only),french-only,tax_fr_vs_en,mrr10,0.1647,0.1394,0.1930
+camembert-fr,sentence-camembert-base (French-only),french-only,tax_cross_en_q_fr_docs,mrr10,-0.1230,-0.1490,-0.0958
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,en->en,hit1,0.7789,0.7511,0.8056
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,en->en,hit5,0.8978,0.8789,0.9167
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,en->en,mrr10,0.8324,0.8111,0.8535
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,fr->fr,hit1,0.7267,0.6978,0.7556
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,fr->fr,hit5,0.8711,0.8500,0.8922
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,fr->fr,mrr10,0.7889,0.7653,0.8114
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,en->fr,hit1,0.7300,0.7000,0.7589
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,en->fr,hit5,0.8722,0.8511,0.8944
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,en->fr,mrr10,0.7911,0.7671,0.8142
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,fr->en,hit1,0.7211,0.6933,0.7500
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,fr->en,hit5,0.8700,0.8478,0.8922
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,fr->en,mrr10,0.7869,0.7643,0.8104
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,tax_fr_vs_en,hit1,-0.0522,-0.0800,-0.0244
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0489,-0.0722,-0.0244
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,tax_fr_vs_en,hit5,-0.0267,-0.0433,-0.0100
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0256,-0.0411,-0.0100
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,tax_fr_vs_en,mrr10,-0.0436,-0.0623,-0.0251
+para-minilm,paraphrase-multilingual-MiniLM-L12-v2,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0414,-0.0577,-0.0245
+labse,LaBSE,multilingual,en->en,hit1,0.6700,0.6389,0.7000
+labse,LaBSE,multilingual,en->en,hit5,0.8522,0.8300,0.8756
+labse,LaBSE,multilingual,en->en,mrr10,0.7482,0.7230,0.7730
+labse,LaBSE,multilingual,fr->fr,hit1,0.6111,0.5800,0.6422
+labse,LaBSE,multilingual,fr->fr,hit5,0.8167,0.7911,0.8422
+labse,LaBSE,multilingual,fr->fr,mrr10,0.6971,0.6714,0.7233
+labse,LaBSE,multilingual,en->fr,hit1,0.6511,0.6189,0.6833
+labse,LaBSE,multilingual,en->fr,hit5,0.8389,0.8144,0.8633
+labse,LaBSE,multilingual,en->fr,mrr10,0.7313,0.7055,0.7578
+labse,LaBSE,multilingual,fr->en,hit1,0.5678,0.5356,0.5989
+labse,LaBSE,multilingual,fr->en,hit5,0.7567,0.7300,0.7844
+labse,LaBSE,multilingual,fr->en,mrr10,0.6489,0.6228,0.6760
+labse,LaBSE,multilingual,tax_fr_vs_en,hit1,-0.0589,-0.0844,-0.0333
+labse,LaBSE,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0189,-0.0389,0.0022
+labse,LaBSE,multilingual,tax_fr_vs_en,hit5,-0.0356,-0.0556,-0.0144
+labse,LaBSE,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0133,-0.0289,0.0011
+labse,LaBSE,multilingual,tax_fr_vs_en,mrr10,-0.0511,-0.0683,-0.0339
+labse,LaBSE,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0169,-0.0293,-0.0037
+me5-base,multilingual-e5-base,multilingual,en->en,hit1,0.9211,0.9022,0.9378
+me5-base,multilingual-e5-base,multilingual,en->en,hit5,0.9800,0.9700,0.9889
+me5-base,multilingual-e5-base,multilingual,en->en,mrr10,0.9470,0.9338,0.9588
+me5-base,multilingual-e5-base,multilingual,fr->fr,hit1,0.8933,0.8722,0.9144
+me5-base,multilingual-e5-base,multilingual,fr->fr,hit5,0.9733,0.9622,0.9833
+me5-base,multilingual-e5-base,multilingual,fr->fr,mrr10,0.9279,0.9135,0.9419
+me5-base,multilingual-e5-base,multilingual,en->fr,hit1,0.8756,0.8522,0.8967
+me5-base,multilingual-e5-base,multilingual,en->fr,hit5,0.9633,0.9500,0.9756
+me5-base,multilingual-e5-base,multilingual,en->fr,mrr10,0.9139,0.8970,0.9293
+me5-base,multilingual-e5-base,multilingual,fr->en,hit1,0.8267,0.8011,0.8511
+me5-base,multilingual-e5-base,multilingual,fr->en,hit5,0.9311,0.9144,0.9456
+me5-base,multilingual-e5-base,multilingual,fr->en,mrr10,0.8693,0.8498,0.8885
+me5-base,multilingual-e5-base,multilingual,tax_fr_vs_en,hit1,-0.0278,-0.0456,-0.0111
+me5-base,multilingual-e5-base,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0456,-0.0644,-0.0278
+me5-base,multilingual-e5-base,multilingual,tax_fr_vs_en,hit5,-0.0067,-0.0167,0.0033
+me5-base,multilingual-e5-base,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0167,-0.0278,-0.0056
+me5-base,multilingual-e5-base,multilingual,tax_fr_vs_en,mrr10,-0.0191,-0.0303,-0.0083
+me5-base,multilingual-e5-base,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0331,-0.0455,-0.0215
+me5-large,multilingual-e5-large,multilingual,en->en,hit1,0.9333,0.9156,0.9489
+me5-large,multilingual-e5-large,multilingual,en->en,hit5,0.9867,0.9789,0.9933
+me5-large,multilingual-e5-large,multilingual,en->en,mrr10,0.9563,0.9443,0.9670
+me5-large,multilingual-e5-large,multilingual,fr->fr,hit1,0.9144,0.8944,0.9322
+me5-large,multilingual-e5-large,multilingual,fr->fr,hit5,0.9844,0.9756,0.9922
+me5-large,multilingual-e5-large,multilingual,fr->fr,mrr10,0.9441,0.9311,0.9557
+me5-large,multilingual-e5-large,multilingual,en->fr,hit1,0.9133,0.8933,0.9311
+me5-large,multilingual-e5-large,multilingual,en->fr,hit5,0.9844,0.9756,0.9922
+me5-large,multilingual-e5-large,multilingual,en->fr,mrr10,0.9425,0.9289,0.9548
+me5-large,multilingual-e5-large,multilingual,fr->en,hit1,0.8867,0.8656,0.9078
+me5-large,multilingual-e5-large,multilingual,fr->en,hit5,0.9711,0.9589,0.9811
+me5-large,multilingual-e5-large,multilingual,fr->en,mrr10,0.9215,0.9061,0.9358
+me5-large,multilingual-e5-large,multilingual,tax_fr_vs_en,hit1,-0.0189,-0.0322,-0.0056
+me5-large,multilingual-e5-large,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0200,-0.0344,-0.0056
+me5-large,multilingual-e5-large,multilingual,tax_fr_vs_en,hit5,-0.0022,-0.0089,0.0033
+me5-large,multilingual-e5-large,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0022,-0.0100,0.0044
+me5-large,multilingual-e5-large,multilingual,tax_fr_vs_en,mrr10,-0.0121,-0.0205,-0.0039
+me5-large,multilingual-e5-large,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0138,-0.0227,-0.0052
+bge-m3,BGE-M3,multilingual,en->en,hit1,0.9133,0.8944,0.9311
+bge-m3,BGE-M3,multilingual,en->en,hit5,0.9833,0.9744,0.9911
+bge-m3,BGE-M3,multilingual,en->en,mrr10,0.9443,0.9317,0.9561
+bge-m3,BGE-M3,multilingual,fr->fr,hit1,0.8967,0.8767,0.9167
+bge-m3,BGE-M3,multilingual,fr->fr,hit5,0.9744,0.9633,0.9833
+bge-m3,BGE-M3,multilingual,fr->fr,mrr10,0.9299,0.9148,0.9433
+bge-m3,BGE-M3,multilingual,en->fr,hit1,0.8722,0.8500,0.8944
+bge-m3,BGE-M3,multilingual,en->fr,hit5,0.9633,0.9500,0.9744
+bge-m3,BGE-M3,multilingual,en->fr,mrr10,0.9126,0.8966,0.9279
+bge-m3,BGE-M3,multilingual,fr->en,hit1,0.8789,0.8567,0.8989
+bge-m3,BGE-M3,multilingual,fr->en,hit5,0.9678,0.9556,0.9789
+bge-m3,BGE-M3,multilingual,fr->en,mrr10,0.9177,0.9024,0.9324
+bge-m3,BGE-M3,multilingual,tax_fr_vs_en,hit1,-0.0167,-0.0322,-0.0022
+bge-m3,BGE-M3,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0411,-0.0589,-0.0244
+bge-m3,BGE-M3,multilingual,tax_fr_vs_en,hit5,-0.0089,-0.0178,0.0000
+bge-m3,BGE-M3,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0200,-0.0311,-0.0111
+bge-m3,BGE-M3,multilingual,tax_fr_vs_en,mrr10,-0.0144,-0.0238,-0.0050
+bge-m3,BGE-M3,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0317,-0.0428,-0.0210
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,en->en,hit1,0.9256,0.9078,0.9422
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,en->en,hit5,0.9733,0.9622,0.9822
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,en->en,mrr10,0.9468,0.9336,0.9593
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,fr->fr,hit1,0.8700,0.8478,0.8922
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,fr->fr,hit5,0.9511,0.9367,0.9645
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,fr->fr,mrr10,0.9066,0.8894,0.9233
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,en->fr,hit1,0.8856,0.8633,0.9056
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,en->fr,hit5,0.9556,0.9422,0.9678
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,en->fr,mrr10,0.9185,0.9022,0.9336
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,fr->en,hit1,0.8500,0.8267,0.8722
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,fr->en,hit5,0.9411,0.9244,0.9567
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,fr->en,mrr10,0.8894,0.8710,0.9068
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,tax_fr_vs_en,hit1,-0.0556,-0.0745,-0.0367
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,tax_cross_en_q_fr_docs,hit1,-0.0400,-0.0567,-0.0244
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,tax_fr_vs_en,hit5,-0.0222,-0.0344,-0.0111
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,tax_cross_en_q_fr_docs,hit5,-0.0178,-0.0278,-0.0078
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,tax_fr_vs_en,mrr10,-0.0403,-0.0529,-0.0279
+qwen3-0.6b,Qwen3-Embedding-0.6B,multilingual,tax_cross_en_q_fr_docs,mrr10,-0.0284,-0.0392,-0.0184
